@@ -1,12 +1,14 @@
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;background:#1e1e2e;color:#eee;font-family:system-ui,sans-serif}
 .jeu{width:min(100%,540px);padding:24px;border-radius:16px;background:#2a2a3d;text-align:center}
+a{display:block; padding:14px; border:2px solid #555; border-radius:8px; background:#35354d; color:#eee; text-decoration:none;}
+a:hover{border-color:#8ab4f8; background:#8ab4f8; color:#111;}
 .score{font-size:1.2rem}
 .message{min-height:1.5em;font-weight:bold}
 button,input,select{font:inherit;padding:10px 16px;border-radius:8px;border:2px solid #555;background:#35354d;color:#eee}
 button{cursor:pointer}
-button:hover{border-color:#8ab4f8}
-button:disabled{opacity:.5;cursor:not-allowed}
+button:hover:not(:disabled){border-color:#8ab4f8}
+button:disabled{opacity:.5;cursor:default}
 .grille{display:grid;grid-template-columns:repeat(var(--colonnes,3),1fr);gap:6px;margin:16px 0}
 .case{aspect-ratio:1;padding:0;min-width:0}
 .rangee{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}
@@ -16,6 +18,9 @@ canvas{display:block;max-width:100%;margin:16px auto;background:#111;border-radi
 .perdu{background:#c62828}
 .cache{display:none !important}
 .gagne:disabled,
-.perdu:disabled {
-	opacity: 1;
-}
+.perdu:disabled {opacity: 1;}
+.partie { visibility: hidden; }
+.partie.visible { visibility: visible; }
+.mot {font-size:larger}
+#grille .carte {aspect-ratio: 1; font-size: 2.5rem; padding: 0;}
+#grille .carte:disabled {cursor: default; opacity: 1;}

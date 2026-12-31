@@ -55,7 +55,7 @@ function avancer(lettre){
 function isIn(lettre){
 	clavier.querySelectorAll("button").forEach(bouton => {if (bouton.innerText === lettre) bouton.classList.add("gagne")})
 	afficherMot()
-	if (mots[nombre].split("").every(lettre => lettresUtilisees.includes(lettre))) end(`Félicitations, vous avez trouvé le mot secre : ${mots[nombre]}`)
+	if (mots[nombre].split("").every(lettre => lettresUtilisees.includes(lettre))) end(`Félicitations, vous avez trouvé le mot secret : ${mots[nombre]}`)
 }
 
 function notIn(lettre){
@@ -64,7 +64,7 @@ function notIn(lettre){
 	erreur++
 	if (erreur === pendu.length) {
 		afficherMot()
-		end(`Perdu, il fallait trouver le mot secre : ${mots[nombre]}`)
+		end(`Perdu, il fallait trouver le mot secret : ${mots[nombre]}`)
 	}
 }
 

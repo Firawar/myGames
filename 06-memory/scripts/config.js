@@ -1,0 +1,10 @@
+const zoneScore = document.getElementById("score")
+const zoneMessage = document.getElementById("message")
+const zoneReccord = document.getElementById("record")
+const grille = document.getElementById("grille")
+const boutonRejouer = document.getElementById("rejouer")
+const symboles = ['🍎', '🍌', '🍇', '🍒', '🍋', '🥝', '🍑', '🍉']
+const deck = [...symboles, ...symboles]
+const cartes  = []
+let retournes = []
+let score = 0
