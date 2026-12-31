@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pendu</title>
+  <link rel="stylesheet" href="jeux.css">
+  <script src="scripts/config.js" defer></script>
+  <script src="scripts/script.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <main class="jeu">
+    <h1>Pendu</h1>
+    <h1 id="mot"></h1>
+	<svg id="pendu" viewBox="0 0 200 250" width="200" height="250"
+	fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+	<!-- la potence, toujours visible -->
+	<path d="M20 230 H180 M50 230 V20 H130 V50" />
+
+	<!-- le bonhomme, une partie par erreur -->
+	<circle class="partie" cx="130" cy="70" r="20" />   <!-- tête -->
+	<path class="partie" d="M130 90 V150" />            <!-- corps -->
+	<path class="partie" d="M130 105 L100 130" />       <!-- bras gauche -->
+	<path class="partie" d="M130 105 L160 130" />       <!-- bras droit -->
+	<path class="partie" d="M130 150 L105 190" />       <!-- jambe gauche -->
+	<path class="partie" d="M130 150 L155 190" />       <!-- jambe droite -->
+	</svg>
+	<p class="message" id="message"></p>
+    <div class="grille" id="clavier" style="--colonnes: 7">
+    </div>
+    <button id="rejouer">Rejouer</button>
+  </main>
+</body>
+</html>
