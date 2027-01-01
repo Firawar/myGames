@@ -8,3 +8,4 @@ const deck = [...symboles, ...symboles]
 const cartes  = []
 let retournes = []
 let score = 0
+let meilleur = Number(localStorage.getItem("memoryMeilleur")) || null
